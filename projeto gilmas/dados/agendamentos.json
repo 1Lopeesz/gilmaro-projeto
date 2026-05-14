@@ -1,0 +1,27 @@
+[
+  {
+    "data": "2026-05-14",
+    "hora": "09:00",
+    "horario_fim": "10:00",
+    "paciente": {
+      "id": 1,
+      "nome": "Rafa Rei Delas"
+    },
+    "profissional": {
+      "id": 3,
+      "nome": "Psicóloga Ana Costa"
+    },
+    "especialidade": {
+      "id": 1,
+      "nome": "Psicologia Clínica"
+    },
+    "status": "confirmado",
+    "notas": "10",
+    "notas_atendimento": null,
+    "data_criacao": "2026-05-13T20:18:10.279228",
+    "data_atualizacao": "2026-05-13T20:18:10.279228",
+    "cancelado_em": null,
+    "motivo_cancelamento": null,
+    "id": "AGD-2026-0001"
+  }
+]
